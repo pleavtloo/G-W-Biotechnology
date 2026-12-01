@@ -9,8 +9,8 @@ os.makedirs(os.path.join(OUT, "brand"), exist_ok=True)
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"}
 
-CACHE = "https://www.gwbioth.com/image/cache/catalog/"
-ORIG = "https://www.gwbioth.com/image/catalog/"
+CACHE = "https://www.gwbiotec.com/image/cache/catalog/"
+ORIG = "https://www.gwbiotec.com/image/catalog/"
 
 # slug -> source path inside /image/catalog/ (original, high-res)
 PRODUCTS = {

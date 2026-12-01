@@ -299,33 +299,43 @@ window.TL = {
     "tcell"
    ],
    "price": 487.2,
-   "blurb": "Soluble, bead-free activation for clinical T-cell expansion.",
-   "desc": "A bead-free activation reagent for in-vitro T-cell activation and expansion, designed for manufacturing workflows where a magnetic separation step is undesirable or where activation must be quenched before harvest.",
+   "blurb": "Nano-scale magnetic beads for clinical T-cell activation, degradable in culture with no bead removal step.",
+   "desc": "A nano-scale magnetic bead reagent for in-vitro T-cell activation and expansion. The particles degrade in culture, so no bead removal or magnetic separation step is needed before harvest - a fit for closed, automated manufacturing where an extra separation would break the process. Two bead sizes are available: 50 nm (GMP-TL6001) and 100 nm (GMP-TL6002).",
    "highlights": [
-    "No magnetic removal step",
-    "Scalable to closed bioreactors",
-    "Designed for T-cell therapy manufacturing"
+    "Nano-scale magnetic beads, 50 nm and 100 nm",
+    {
+     "Degradable": "no bead removal required"
+    },
+    "Scalable to closed bioreactors"
    ],
    "specs": {
+    "Grade": "GMP",
     "Target": "Human T cells",
-    "Format": "Soluble reagent",
+    "Format": "Nano-scale magnetic beads (50 nm / 100 nm)",
     "Application": "Activation & expansion",
+    "Removal": "Not required (degrades in culture)",
     "Endotoxin": "≤ 0.5 EU/mL",
     "Storage": "2–8 °C",
     "Shelf life": "18 months"
    },
    "sizes": [
-    "1 mL"
+    "50 nm, 1 mL",
+    "100 nm, 1 mL"
    ],
    "variants": [
     {
      "sku": "TL-6001-1000",
-     "spec": "1 mL",
+     "spec": "50 nm, 1 mL (GMP)",
      "price": 487.2
     },
     {
      "sku": "GMP-TL6001-1000",
-     "spec": "1 mL (GMP)",
+     "spec": "50 nm, 1 mL (GMP)",
+     "price": 2072
+    },
+    {
+     "sku": "GMP-TL6002-1000",
+     "spec": "100 nm, 1 mL (GMP)",
      "price": 2072
     }
    ],
@@ -1990,11 +2000,11 @@ window.TL = {
   "dc": "Dendritic & Macrophage"
  },
  "contact": {
-  "email": "info@gwbioth.com",
+  "email": "info@gwbiotec.com",
   "phone": "+49 6131 000000",
   "address": "Pfarrer-Bergmann-Straße 59, 55127 Mainz, Deutschland"
  },
  "api": "/api",
- "shop": "https://www.gwbioth.com",
+ "shop": "https://www.gwbiotec.com",
  "turnstileSiteKey": ""
 };

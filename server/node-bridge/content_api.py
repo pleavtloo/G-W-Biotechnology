@@ -172,7 +172,7 @@ def render_invoice(order):
     pdf.set_text_color(110, 110, 110)
     pdf.cell(0, 4.8, "Pfarrer-Bergmann-Straße 59, 55127 Mainz, Deutschland",
              new_x="LMARGIN", new_y="NEXT")
-    pdf.cell(0, 4.8, "info@gwbioth.com   ·   +49 6131 000000",
+    pdf.cell(0, 4.8, "info@gwbiotec.com   ·   +49 6131 000000",
              new_x="LMARGIN", new_y="NEXT")
     pdf.set_text_color(90, 110, 190)
     pdf.cell(0, 4.8, "To Life. From Discovery to Therapy",
@@ -281,8 +281,8 @@ def render_invoice(order):
     pdf.set_font("DJ", "", 7.6)
     pdf.set_text_color(130, 130, 130)
     pdf.multi_cell(0, 4.2, "For research and manufacturing use only. Terms of sale: "
-                   "www.gwbioth.com/terms.html. Shipping and returns: "
-                   "www.gwbioth.com/shipping.html.")
+                   "www.gwbiotec.com/terms.html. Shipping and returns: "
+                   "www.gwbiotec.com/shipping.html.")
 
     out = pdf.output()
     return bytes(out)

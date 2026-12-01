@@ -2556,7 +2556,7 @@ def page_quality():
         recombinant human IL-7 (GMP-TL506) and recombinant human IL-15. File numbers are released
         to customers on request.</p>
       <p style="font-size:.78rem;color:var(--muted-2);line-height:1.55">
-        Status reflects the position published on gwbioth.com. Confirm current status with our
+        Status reflects the position published on gwbiotec.com. Confirm current status with our
         regulatory team before citing a file in a submission.</p>
     </div>
   </div>

@@ -90,7 +90,7 @@ const KV = {
 
 const env = {
   ENVIRONMENT: process.env.ENVIRONMENT || "staging",
-  LEAD_FROM: process.env.LEAD_FROM || "site@gwbioth.com",
+  LEAD_FROM: process.env.LEAD_FROM || "site@gwbiotec.com",
   LEAD_TO: process.env.LEAD_TO || "",
   LEAD_REPLY_TO: process.env.LEAD_REPLY_TO || "",
   RECEIPT_SIGNER: process.env.RECEIPT_SIGNER || "",
@@ -397,7 +397,7 @@ async function handleRegister(rawBody, req, res) {
   }
 
   await sendMailDirect({
-    to: process.env.LEAD_TO || "info@gwbioth.com",
+    to: process.env.LEAD_TO || "info@gwbiotec.com",
     subject: "[account] New registration — " + company,
     text: "New customer account waiting for approval.\n\n" +
       "Name:    " + name + "\nCompany: " + company + "\nEmail:   " + email + "\n\n" +
@@ -626,7 +626,7 @@ async function sendMailDirect({ to, subject, text }) {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
-        from: process.env.LEAD_FROM || "G&W Biotechnologie GmbH <noreply@gwbioth.com>",
+        from: process.env.LEAD_FROM || "G&W Biotechnologie GmbH <noreply@gwbiotec.com>",
         to: Array.isArray(to) ? to : [to],
         subject: subject,
         text: text,
@@ -767,7 +767,7 @@ async function createOrder(rawBody, req, res) {
         : "Payment: we will email a secure card payment link within one business day (Mon–Fri).\n" +
           "Card details are entered on Stripe's page, not on our site.");
 
-  const mailTo = process.env.LEAD_TO || "info@gwbioth.com";
+  const mailTo = process.env.LEAD_TO || "info@gwbiotec.com";
 
   // SMTP takes ~10s per message; the customer must not wait for it. The order is
   // already persisted above, so mail failures are logged and nothing is lost.
@@ -1159,7 +1159,7 @@ const server = http.createServer(async (req, res) => {
           }).catch(() => {});
         }
         sendMailDirect({
-          to: process.env.LEAD_TO || "info@gwbioth.com",
+          to: process.env.LEAD_TO || "info@gwbiotec.com",
           subject: "[paid] " + oid + " \u2014 " + amount,
           text: "Order " + oid + " was paid by card.\n\n" +
             "Customer: " + (f.organisation || f.work_email || "") + "\n" +

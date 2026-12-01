@@ -1,69 +1,91 @@
-Privacy Policy
+Privacy Policy for G&W Biotechnologie GmbH
 
- 
- 
- 
- 
- 
- 
- Privacy Policy for G&W Biotechnologie GmbH 
+Last updated: 1 December 2026
 
- Last Updated: April 12, 2024 
+1. Who is responsible for your data
 
- Thank you for visiting G&W Biotechnologie GmbH ("us", "we", or "our"). Your privacy is important to us. This Privacy Policy outlines how we collect, use, disclose, and safeguard your personal information. By accessing or using our website, you signify your consent to the practices described in this Privacy Policy. 
+The controller within the meaning of Article 4(7) GDPR is:
 
- Information We Collect 
+G&W Biotechnologie GmbH
+Pfarrer-Bergmann-Straße 59
+55127 Mainz
+Germany
 
- We may collect both personally identifiable information (PII) and non-personally identifiable information (non-PII) about you when you interact with our website. This information may include: 
+Email: info@gwbiotec.com
+Phone: +49 6131 000000
 
- Personal Information : This includes your name, email address, postal address, phone number, and payment information when you make a purchase. 
+Represented by the managing director named in the Impressum.
 
- Usage Information : We collect information about how you interact with our website, such as your IP address, browser type, operating system, pages viewed, and referring URLs. 
+2. Data protection contact
 
- Cookies and Tracking Technologies : This website does not set advertising or analytics cookies. Your shopping cart is stored in your browser's local storage and is not transmitted to us until you submit an order; clearing your browser data will empty the cart. We keep an internal, cookie-free count of page views in which the visitor address is reduced to an irreversible hash and never stored in readable form. 
+Questions about this policy or about how we handle your data can be sent to info@gwbiotec.com with the subject line "Data protection". We have not appointed a statutory data protection officer, as the conditions of Article 37 GDPR are not met.
 
- How We Use Your Information 
+3. What we collect and why
 
- We may use the information we collect from you for various purposes, including but not limited to: 
+We process personal data only where it is necessary to operate this website and to fulfil orders.
 
- Processing and fulfilling your orders. 
+Order and account data: name, organisation, delivery and invoice address, email address, phone number, order history and payment status. This is required to conclude and perform the contract (Article 6(1)(b) GDPR).
 
- Sending transactional emails and order updates. 
+Payment data: card payments are processed by Stripe Payments Europe, Ltd. We never receive or store full card numbers; we receive only a payment status and a transaction reference. Bank transfer details are processed by our bank.
 
- Personalizing your experience on our website. 
+Enquiry data: the content of messages you send through the contact form, including the email address and any technical information you volunteer. We use this to answer your enquiry (Article 6(1)(b) or (f) GDPR).
 
- Improving our products, services, and website functionality. 
+Technical data: server logs containing IP address, timestamp, requested URL, HTTP status and user agent. These are processed to keep the service available and secure (Article 6(1)(f) GDPR, legitimate interest in operating a stable and secure website) and are deleted after 30 days.
 
- Communicating with you about promotions, surveys, and news. 
+Usage counting: we keep an internal, cookie-free count of page views. The visitor address is reduced to an irreversible hash before storage and is never written in readable form. No profiles are created and the data is not shared.
 
- Analyzing website usage and trends. 
+4. Cookies and local storage
 
- Information Sharing and Disclosure 
+This website sets no advertising or analytics cookies. Your shopping cart is stored in your browser's local storage and is not transmitted to us until you submit an order. Clearing your browser data empties the cart. Because no cookies requiring consent are used, no cookie banner is displayed.
 
- We do not sell or rent your personal information to third parties. However, we may share your information in the following circumstances: 
+5. How long we keep data
 
- Service Providers : We may share your information with third-party service providers who help us operate our website and fulfill orders. 
+Order and invoice records are retained for ten years to comply with German commercial and tax law (§ 147 AO, § 257 HGB). Account data is deleted 24 months after the last activity unless a statutory retention period applies. Contact enquiries are deleted 12 months after the matter is closed. Server logs are deleted after 30 days.
 
- Legal Compliance : We may disclose your information if required by law or in response to valid legal processes, such as court orders or government requests. 
+6. Who receives your data
 
- Data Security 
+We share data only where necessary:
 
- We implement reasonable security measures to protect your personal information. However, no data transmission or storage system can be guaranteed to be 100% secure. You are responsible for maintaining the confidentiality of any passwords or account credentials you use on our website. 
+- Stripe Payments Europe, Ltd. for card payments
+- our bank for transfers
+- the carrier commissioned with delivery
+- our email provider and hosting provider as processors under Article 28 GDPR
 
- Your Choices 
+All processors are bound by written data processing agreements. We do not sell personal data and do not pass it to third parties for advertising.
 
- You have the right to: 
+7. Transfers outside the European Economic Area
 
- Access, correct, or delete your personal information. 
+Our website and email are hosted within the European Union and the United States. Where a transfer to the United States occurs, it is based on the EU-US Data Privacy Framework or on Standard Contractual Clauses approved by the European Commission (Article 46 GDPR). You may request a copy of the safeguards applied.
 
- Opt out of marketing communications. 
+8. Your rights
 
- Disable cookies through your browser settings. 
+Under Articles 15 to 21 GDPR you have the right to:
 
- Changes to This Privacy Policy 
+- access the personal data we hold about you
+- rectification of inaccurate data
+- erasure ("right to be forgotten")
+- restriction of processing
+- data portability in a machine-readable format
+- object to processing based on legitimate interest
+- withdraw consent at any time, with effect for the future
 
- We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. Your continued use of our website after such modifications signifies your acceptance of the updated Privacy Policy. 
+To exercise any of these rights, write to info@gwbiotec.com. We respond within one month.
 
- Contact Us 
+9. Right to complain
 
- If you have any questions or concerns about this Privacy Policy, please contact us.
+You may lodge a complaint with the supervisory authority responsible for us:
+
+Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz
+Hintere Bleiche 34
+55116 Mainz
+Germany
+
+You may also complain to the authority in your own country of residence.
+
+10. Security
+
+Data is transmitted over TLS. Access to order data is restricted to staff who need it. Passwords are stored only as salted hashes. No system is completely secure; if you suspect misuse of your account, contact us immediately.
+
+11. Changes
+
+We update this policy when our processing changes. The version published on this page at the time of your visit applies.
