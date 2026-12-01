@@ -464,9 +464,9 @@ def footer():
       </div>
     </div>
     <div class="footer__offices">
-      <div class="office">{pin}<div><b>United States</b>
+      <div class="office">{pin}<div><b>Germany</b>
         <p>Pfarrer-Bergmann-Straße 59, 55127 Mainz<br>
-        Tel +1 442 944 9891 · Mon–Fri, 9:00–17:00 PT</p></div></div>
+        Tel +1 442 944 9891 · Mon–Fri, 9:00–17:00 CET</p></div></div>
       <div class="office">{factory}<div><b>Manufacturing &amp; R&amp;D</b>
         <p>3,400 m² GMP cleanroom and R&amp;D laboratory<br>
         Bead, protein and serum-free medium platforms</p></div></div>
@@ -1298,7 +1298,7 @@ def page_checkout():
         <div class="fld fld--wide"><label>Shipping address <i>*</i></label><input name="address" required placeholder="Street and number" autocomplete="street-address"></div>
         <div class="fld"><label>City</label><input name="city" autocomplete="address-level2"></div>
         <div class="fld"><label>Postal code</label><input name="postcode" autocomplete="postal-code"></div>
-        <div class="fld"><label>Country <i>*</i></label><input name="country" required placeholder="United States" autocomplete="country-name"></div>
+        <div class="fld"><label>Country <i>*</i></label><input name="country" required placeholder="Germany" autocomplete="country-name"></div>
       </div>
       <div class="fld" style="margin-top:14px">
         <label>Notes for the team</label>
@@ -3547,7 +3547,7 @@ def page_contact():
             <div class="fld"><label>Full name <i>*</i></label><input required placeholder="Jane Doe"></div>
             <div class="fld"><label>Work email <i>*</i></label><input type="email" required placeholder="jane@company.com"></div>
             <div class="fld"><label>Organisation <i>*</i></label><input required placeholder="Company / institute"></div>
-            <div class="fld"><label>Country</label><input placeholder="United States"></div>
+            <div class="fld"><label>Country</label><input placeholder="Germany"></div>
             <div class="fld"><label>I am interested in</label>
               <select>
                 <option>Product quote</option>
@@ -3578,11 +3578,11 @@ def page_contact():
       </div>
       <div class="reveal">
         <div class="qcard" style="margin-bottom:14px">
-          <div class="qcard__ico">{pin}</div><h3>United States</h3>
-          <p>Pfarrer-Bergmann-Straße 59<br>55127 Mainz<br>United States</p>
+          <div class="qcard__ico">{pin}</div><h3>Germany</h3>
+          <p>Pfarrer-Bergmann-Straße 59<br>55127 Mainz<br>Deutschland</p>
           <p style="margin-top:10px"><a href="tel:{pr}" style="color:var(--brand);font-weight:600">{ph}</a><br>
             <a href="mailto:{em}" style="color:var(--brand);font-weight:600">{em}</a></p>
-          <p style="margin-top:10px">Mon–Fri, 9:00–17:00 PT</p>
+          <p style="margin-top:10px">Mon–Fri, 9:00–17:00 CET</p>
         </div>
         <div class="qcard" style="margin-bottom:14px">
           <div class="qcard__ico">{fac}</div><h3>Manufacturing &amp; R&amp;D</h3>
@@ -3624,7 +3624,7 @@ def page_contact():
         "url": COMPANY["site_url"] + "/contact.html",
     }
     return head("Contact — G&W Biotechnologie GmbH",
-                "Request a quote, technical support, DMF letter of authorisation or schedule an audit. Mainz, California.",
+                "Request a quote, technical support, DMF letter of authorisation or schedule an audit. Mainz, Germany.",
                 "contact", jsonld=contact_ld) + header("Contact") + body + footer()
 
 
