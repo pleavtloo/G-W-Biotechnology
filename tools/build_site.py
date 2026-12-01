@@ -355,7 +355,7 @@ def header(active):
     <div class="topbar__links">
       <a href="platform.html">Platform</a>
       <a href="resources.html#coa">COA lookup</a>
-      <a href="contact.html">+49 6131 000000</a>
+      <a href="contact.html">+1 442 944 9891</a>
     </div>
   </div>
 </div>
@@ -466,7 +466,7 @@ def footer():
     <div class="footer__offices">
       <div class="office">{pin}<div><b>United States</b>
         <p>Pfarrer-Bergmann-Straße 59, 55127 Mainz<br>
-        Tel +49 6131 000000 · Mon–Fri, 9:00–17:00 PT</p></div></div>
+        Tel +1 442 944 9891 · Mon–Fri, 9:00–17:00 PT</p></div></div>
       <div class="office">{factory}<div><b>Manufacturing &amp; R&amp;D</b>
         <p>3,400 m² GMP cleanroom and R&amp;D laboratory<br>
         Bead, protein and serum-free medium platforms</p></div></div>

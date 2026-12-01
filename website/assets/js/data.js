@@ -2001,7 +2001,7 @@ window.TL = {
  },
  "contact": {
   "email": "info@gwbiotec.com",
-  "phone": "+49 6131 000000",
+  "phone": "+1 442 944 9891",
   "address": "Pfarrer-Bergmann-Straße 59, 55127 Mainz, Deutschland"
  },
  "api": "/api",
