@@ -391,7 +391,7 @@ p {
 }
 
 .brand img {
-  height: 40px;
+  height: 32px;
   width: auto;
 }
 
@@ -7278,7 +7278,7 @@ button[aria-busy="true"] {
    than dropping a nav item.
    ------------------------------------------------------------------ */
 .brand img {
-  height: 23px;
+  height: 32px;
 }
 
 .nav__link {

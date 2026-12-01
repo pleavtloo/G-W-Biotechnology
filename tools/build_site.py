@@ -3712,7 +3712,9 @@ def stamp_assets():
 
     versions = {}
     for rel in ("assets/css/style.css", "assets/js/main.js",
-                "assets/js/manage.js", "assets/js/data.js"):
+                "assets/js/manage.js", "assets/js/data.js",
+                # without this a swapped favicon keeps showing for days
+                "assets/img/brand/favicon.png"):
         v = digest(rel)
         if v:
             versions[rel] = v
