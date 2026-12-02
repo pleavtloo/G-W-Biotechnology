@@ -1240,7 +1240,7 @@ def page_cart():
   <div class="container phero__inner">
     <div class="crumbs"><a href="index.html">Home</a>{c}<span>Cart</span></div>
     <h1>Your cart</h1>
-    <p>Review the pack sizes below, then send the enquiry. Prices are list prices in USD,
+    <p>Review the pack sizes below, then send the enquiry. Prices are list prices in {curcode},
       excluding shipping and local duties.</p>
   </div>
 </section>
@@ -1254,7 +1254,7 @@ def page_cart():
     <div id="cart-body" hidden>
       <div class="cart-lines" id="cart-lines"></div>
       <div class="cart-foot">
-        <div class="cart-total">Subtotal <b id="cart-subtotal">$0</b></div>
+        <div class="cart-total">Subtotal <b id="cart-subtotal">{cur}0</b></div>
         <div class="cart-actions">
           <a class="btn" id="cart-checkout" href="checkout.html">Proceed to checkout {ar}</a>
           <a class="btn btn--ghost" id="cart-quote" href="contact.html#quote">Request a quote</a>
@@ -1266,7 +1266,8 @@ def page_cart():
   </div>
 </section>
 </main>
-""".format(c=ic("chev"), ar=ic("arrow"))
+""".format(c=ic("chev"), ar=ic("arrow"),
+            cur=CUR, curcode=COMPANY.get("currency_code") or "USD")
     return (head("Cart — G&W Biotechnologie GmbH", "Review the pack sizes in your cart.", "cart")
             + header("Cart") + body + footer())
 
@@ -1348,7 +1349,8 @@ def page_checkout():
   </div>
 </section>
 </main>
-""".format(c=ic("chev"), ar=ic("arrow"))
+""".format(c=ic("chev"), ar=ic("arrow"),
+            cur=CUR, curcode=COMPANY.get("currency_code") or "USD")
     return (head("Checkout — G&W Biotechnologie GmbH", "Request an order and we confirm within one business day (Mon–Fri).", "checkout")
             + header("Checkout") + body + footer())
 
@@ -3167,8 +3169,8 @@ def page_partners():
           <div class="fld"><label>Current portfolio</label><input placeholder="What you sell today"></div>
           <div class="fld"><label>Estimated annual volume</label>
             <select>
-              <option>Under $100k</option><option>$100k – $500k</option>
-              <option>$500k – $1M</option><option>Above $1M</option>
+              <option>Under {cur}100k</option><option>{cur}100k – {cur}500k</option>
+              <option>{cur}500k – {cur}1M</option><option>Above {cur}1M</option>
             </select></div>
           <div class="fld fld--full"><label>Anything else</label>
             <textarea placeholder="Existing customers, registration status, warehouse capability."></textarea></div>
@@ -3185,7 +3187,8 @@ def page_partners():
 </section>
 </main>""".format(c=ic("chev"), ar=ic("arrow"), ck=ic("check"),
                   models=models_html, benefits=benefits_html,
-                  criteria=criteria_html, steps=steps_html)
+                  criteria=criteria_html, steps=steps_html,
+                  cur=CUR, curcode=COMPANY.get("currency_code") or "USD")
     return head("Partners — distributors, OEM and academic referrals | G&W Biotechnologie GmbH",
                 "Distributor, OEM and referral partnerships for G&W life science tools. Territory defined by agreement, technical training included.",
                 "partners") + header("Company") + body + footer()
