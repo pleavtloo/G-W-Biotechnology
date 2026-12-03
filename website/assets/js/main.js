@@ -866,6 +866,10 @@
     var docList = document.getElementById("pdp-doclist");
     if (docList) {
       var tabDocs = p.docs || [];
+      if (!tabDocs.length) {
+        docList.innerHTML = '<p class="pdp__docs-none">Documents for this product ' +
+          'are available on request.</p>';
+      } else {
       var tabHtml = tabDocs.map(function (d) {
         var coa = d.kind === "coa";
         return '<a class="doc" href="' + (coa ? "#" : dlEscDoc(d.url)) + '"' +
@@ -876,6 +880,7 @@
       tabHtml += '<a class="doc" href="contact.html#quote">' +
         '<b>DMF letter of authorisation</b><span>On request</span></a>';
       docList.innerHTML = tabHtml;
+      }
     }
 
     // documents for this SKU (sds is per family, the rest per product)

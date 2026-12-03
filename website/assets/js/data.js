@@ -2898,18 +2898,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-15ml-tile.webp",
-   "docs": [
-    {
-     "kind": "file",
-     "label": "DMF filing summary",
-     "url": "docs/dmf-summary.pdf"
-    },
-    {
-     "kind": "file",
-     "label": "Quality system overview",
-     "url": "docs/quality-overview.pdf"
-    }
-   ],
+   "docs": [],
    "shopId": 0
   },
   {
@@ -2973,18 +2962,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-4ml-tile.webp",
-   "docs": [
-    {
-     "kind": "file",
-     "label": "DMF filing summary",
-     "url": "docs/dmf-summary.pdf"
-    },
-    {
-     "kind": "file",
-     "label": "Quality system overview",
-     "url": "docs/quality-overview.pdf"
-    }
-   ],
+   "docs": [],
    "shopId": 0
   },
   {
@@ -3048,18 +3026,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-05ml-tile.webp",
-   "docs": [
-    {
-     "kind": "file",
-     "label": "DMF filing summary",
-     "url": "docs/dmf-summary.pdf"
-    },
-    {
-     "kind": "file",
-     "label": "Quality system overview",
-     "url": "docs/quality-overview.pdf"
-    }
-   ],
+   "docs": [],
    "shopId": 0
   },
   {
@@ -3104,18 +3071,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/pvdf-membrane-022-tile.webp",
-   "docs": [
-    {
-     "kind": "file",
-     "label": "DMF filing summary",
-     "url": "docs/dmf-summary.pdf"
-    },
-    {
-     "kind": "file",
-     "label": "Quality system overview",
-     "url": "docs/quality-overview.pdf"
-    }
-   ],
+   "docs": [],
    "shopId": 0
   },
   {
@@ -3160,18 +3116,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/pvdf-membrane-045-tile.webp",
-   "docs": [
-    {
-     "kind": "file",
-     "label": "DMF filing summary",
-     "url": "docs/dmf-summary.pdf"
-    },
-    {
-     "kind": "file",
-     "label": "Quality system overview",
-     "url": "docs/quality-overview.pdf"
-    }
-   ],
+   "docs": [],
    "shopId": 0
   }
  ],

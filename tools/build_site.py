@@ -3684,9 +3684,11 @@ def product_docs(p):
     add("coa", "COA", "coa-%s.pdf" % p["slug"])
     add("sds", "SDS", "sds-%s.pdf" % p["cat"])
 
-    # company documents that appear on every product page
-    add("file", "DMF filing summary", "dmf-summary.pdf")
-    add("file", "Quality system overview", "quality-overview.pdf")
+    # The DMF and the quality dossier describe the biologics programme; lab
+    # plastics (membranes, filters) are outside it, so they get neither.
+    if p.get("cat") != "consumables":
+        add("file", "DMF filing summary", "dmf-summary.pdf")
+        add("file", "Quality system overview", "quality-overview.pdf")
 
     return got
 
