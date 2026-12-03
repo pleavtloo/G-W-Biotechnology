@@ -40,7 +40,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/actsep-cd3-cd28-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-actsep-cd3-cd28.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-actsep-cd3-cd28.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-beads.pdf"
+    }
+   ],
    "shopId": 568
   },
   {
@@ -83,7 +99,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/maxsortin-cd3-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-maxsortin-cd3.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-maxsortin-cd3.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-beads.pdf"
+    }
+   ],
    "shopId": 581
   },
   {
@@ -131,7 +163,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/maxsortin-cd4-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-maxsortin-cd4.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-maxsortin-cd4.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-beads.pdf"
+    }
+   ],
    "shopId": 586
   },
   {
@@ -179,7 +227,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd8-beads-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cd8-beads.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cd8-beads.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-beads.pdf"
+    }
+   ],
    "shopId": 607
   },
   {
@@ -221,7 +285,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/maxsortin-cd14-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-maxsortin-cd14.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-maxsortin-cd14.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-beads.pdf"
+    }
+   ],
    "shopId": 609
   },
   {
@@ -258,7 +338,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/maxsortin-cd14-kit-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-maxsortin-cd14-kit.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-maxsortin-cd14-kit.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-beads.pdf"
+    }
+   ],
    "shopId": 576
   },
   {
@@ -295,7 +391,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/tcr-ab-beads-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-tcr-ab-beads.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-tcr-ab-beads.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-beads.pdf"
+    }
+   ],
    "shopId": 589
   },
   {
@@ -344,7 +456,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/actcel-t-activation-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-actcel-t-activation.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-actcel-t-activation.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-beads.pdf"
+    }
+   ],
    "shopId": 593
   },
   {
@@ -381,7 +509,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd3-mab-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cd3-mab.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cd3-mab.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-antibodies.pdf"
+    }
+   ],
    "shopId": 561
   },
   {
@@ -418,7 +562,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd28-mab-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cd28-mab.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cd28-mab.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-antibodies.pdf"
+    }
+   ],
    "shopId": 559
   },
   {
@@ -460,7 +620,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd16-mab-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cd16-mab.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cd16-mab.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-antibodies.pdf"
+    }
+   ],
    "shopId": 597
   },
   {
@@ -495,7 +671,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd20-mab-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cd20-mab.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cd20-mab.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-antibodies.pdf"
+    }
+   ],
    "shopId": 560
   },
   {
@@ -530,7 +722,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd52-mab-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cd52-mab.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cd52-mab.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-antibodies.pdf"
+    }
+   ],
    "shopId": 558
   },
   {
@@ -567,7 +775,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd137-mab-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cd137-mab.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cd137-mab.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-antibodies.pdf"
+    }
+   ],
    "shopId": 530
   },
   {
@@ -605,7 +829,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il2-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-il2.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-il2.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 528
   },
   {
@@ -648,7 +888,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il3-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-il3.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-il3.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 569
   },
   {
@@ -699,7 +955,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il7-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-il7.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-il7.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 533
   },
   {
@@ -750,7 +1022,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il12-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-il12.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-il12.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 539
   },
   {
@@ -801,7 +1089,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il15-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-il15.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-il15.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 572
   },
   {
@@ -845,7 +1149,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il18-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-il18.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-il18.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 541
   },
   {
@@ -895,7 +1215,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il21-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-il21.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-il21.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 622
   },
   {
@@ -932,7 +1268,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/activin-a-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-activin-a.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-activin-a.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 595
   },
   {
@@ -981,7 +1333,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/bfgf-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-bfgf.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-bfgf.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 544
   },
   {
@@ -1024,7 +1392,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/egf-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-egf.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-egf.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 619
   },
   {
@@ -1068,7 +1452,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/fibronectin-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-fibronectin.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-fibronectin.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 546
   },
   {
@@ -1111,7 +1511,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/vitronectin-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-vitronectin.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-vitronectin.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 549
   },
   {
@@ -1148,7 +1564,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/laminin-511-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-laminin-511.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-laminin-511.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 635
   },
   {
@@ -1185,7 +1617,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/noggin-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-noggin.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-noggin.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 631
   },
   {
@@ -1229,7 +1677,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/tgf-b1-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-tgf-b1.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-tgf-b1.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 632
   },
   {
@@ -1273,7 +1737,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/4-1bb-ligand-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-4-1bb-ligand.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-4-1bb-ligand.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 543
   },
   {
@@ -1322,7 +1802,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/scf-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-scf.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-scf.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 554
   },
   {
@@ -1360,7 +1856,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/flt3l-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-flt3l.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-flt3l.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 545
   },
   {
@@ -1403,7 +1915,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/tnfa-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-tnfa.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-tnfa.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-proteins.pdf"
+    }
+   ],
    "shopId": 615
   },
   {
@@ -1440,7 +1968,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/nk-kit-30-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-nk-kit-30.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-nk-kit-30.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": 600
   },
   {
@@ -1477,7 +2021,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/nk-kit-20-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-nk-kit-20.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-nk-kit-20.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": 564
   },
   {
@@ -1515,7 +2075,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/msc-kit-20-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-msc-kit-20.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-msc-kit-20.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": 565
   },
   {
@@ -1553,7 +2129,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/psc-medium-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-psc-medium.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-psc-medium.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": null
   },
   {
@@ -1588,7 +2180,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/hek293-medium-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-hek293-medium.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-hek293-medium.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": 603
   },
   {
@@ -1624,7 +2232,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/organoid-matrix-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-organoid-matrix.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-organoid-matrix.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": 638
   },
   {
@@ -1661,7 +2285,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cik-kit-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cik-kit.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cik-kit.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": 566
   },
   {
@@ -1700,7 +2340,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cryo-solution-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-cryo-solution.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-cryo-solution.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": 596
   },
   {
@@ -1742,7 +2398,23 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ok432-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "datasheet",
+     "label": "Datasheet",
+     "url": "docs/datasheet-ok432.pdf"
+    },
+    {
+     "kind": "coa",
+     "label": "COA",
+     "url": "docs/coa-ok432.pdf"
+    },
+    {
+     "kind": "sds",
+     "label": "SDS",
+     "url": "docs/sds-media.pdf"
+    }
+   ],
    "shopId": 548
   },
   {
