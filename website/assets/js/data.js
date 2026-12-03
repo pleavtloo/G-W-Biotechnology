@@ -55,6 +55,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-beads.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 568
@@ -114,6 +124,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-beads.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 581
@@ -178,6 +198,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-beads.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 586
@@ -242,6 +272,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-beads.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 607
@@ -300,6 +340,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-beads.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 609
@@ -353,6 +403,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-beads.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 576
@@ -406,6 +466,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-beads.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 589
@@ -471,6 +541,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-beads.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 593
@@ -524,6 +604,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-antibodies.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 561
@@ -577,6 +667,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-antibodies.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 559
@@ -635,6 +735,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-antibodies.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 597
@@ -686,6 +796,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-antibodies.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 560
@@ -737,6 +857,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-antibodies.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 558
@@ -790,6 +920,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-antibodies.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 530
@@ -844,6 +984,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 528
@@ -903,6 +1053,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 569
@@ -970,6 +1130,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 533
@@ -1037,6 +1207,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 539
@@ -1104,6 +1284,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 572
@@ -1164,6 +1354,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 541
@@ -1230,6 +1430,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 622
@@ -1283,6 +1493,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 595
@@ -1348,6 +1568,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 544
@@ -1407,6 +1637,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 619
@@ -1467,6 +1707,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 546
@@ -1526,6 +1776,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 549
@@ -1579,6 +1839,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 635
@@ -1632,6 +1902,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 631
@@ -1692,6 +1972,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 632
@@ -1752,6 +2042,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 543
@@ -1817,6 +2117,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 554
@@ -1871,6 +2181,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 545
@@ -1930,6 +2250,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-proteins.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 615
@@ -1983,6 +2313,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 600
@@ -2036,6 +2376,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 564
@@ -2090,6 +2440,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 565
@@ -2144,6 +2504,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": null
@@ -2195,6 +2565,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 603
@@ -2247,6 +2627,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 638
@@ -2300,6 +2690,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 566
@@ -2355,6 +2755,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 596
@@ -2413,6 +2823,16 @@ window.TL = {
      "kind": "sds",
      "label": "SDS",
      "url": "docs/sds-media.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
     }
    ],
    "shopId": 548
@@ -2478,7 +2898,18 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-15ml-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
+    }
+   ],
    "shopId": 0
   },
   {
@@ -2542,7 +2973,18 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-4ml-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
+    }
+   ],
    "shopId": 0
   },
   {
@@ -2606,7 +3048,18 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-05ml-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
+    }
+   ],
    "shopId": 0
   },
   {
@@ -2651,7 +3104,18 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/pvdf-membrane-022-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
+    }
+   ],
    "shopId": 0
   },
   {
@@ -2696,7 +3160,18 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/pvdf-membrane-045-tile.webp",
-   "docs": [],
+   "docs": [
+    {
+     "kind": "file",
+     "label": "DMF filing summary",
+     "url": "docs/dmf-summary.pdf"
+    },
+    {
+     "kind": "file",
+     "label": "Quality system overview",
+     "url": "docs/quality-overview.pdf"
+    }
+   ],
    "shopId": 0
   }
  ],

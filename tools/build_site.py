@@ -3671,13 +3671,22 @@ def product_docs(p):
         seen.add(filename)
         got.append({"kind": kind, "label": label, "url": "docs/" + filename})
 
+    # An explicit list wins outright: once an editor has curated the documents
+    # in the admin, guessing from file names would add unwanted entries back.
+    explicit = [d for d in (p.get("docs") or [])
+                if isinstance(d, dict) and d.get("file")]
+    if explicit:
+        for d in explicit:
+            add("file", d.get("label") or "Document", d["file"])
+        return got
+
     add("datasheet", "Datasheet", "datasheet-%s.pdf" % p["slug"])
     add("coa", "COA", "coa-%s.pdf" % p["slug"])
     add("sds", "SDS", "sds-%s.pdf" % p["cat"])
 
-    for extra in p.get("docs") or []:
-        if isinstance(extra, dict) and extra.get("file"):
-            add("file", extra.get("label") or "Document", extra["file"])
+    # company documents that appear on every product page
+    add("file", "DMF filing summary", "dmf-summary.pdf")
+    add("file", "Quality system overview", "quality-overview.pdf")
 
     return got
 
