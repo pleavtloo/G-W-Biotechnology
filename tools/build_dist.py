@@ -253,6 +253,9 @@ def main():
     print("  other %7.1f KB (images, fonts, pdf)" % (stats["other"] / 1024))
     print("  total %7.1f MB" % (total / 1024 / 1024))
     print("  sitemap: %d urls" % (len(SITEMAP) + 42))
+    docs = publish_docs()
+    if docs:
+        print("  documents: %d" % docs)
     return 0
 
 
