@@ -1420,6 +1420,7 @@
           lot: lot.trim(),
           slug: (current && current.slug) || "",
           product: (current && current.name) || "",
+          site: "de",
         }),
       }).then(function (r) { return r.json(); }).then(function (d) {
         if (!d || !d.ok) throw new Error((d && d.error) || "failed");
