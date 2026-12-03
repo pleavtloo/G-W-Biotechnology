@@ -254,18 +254,12 @@
     <dl id="pdp-spectable"></dl>
   </div>
   <div class="tabpanel" data-ppanel="docs" style="display:none">
-    <h3>Documents you can download now</h3>
-    <p>Datasheet, representative COA and the safety data sheet for this product are available
-      without a request. The lot-specific COA ships with your order; the DMF letter of
-      authorisation and the quality agreement are released under a technical agreement.</p>
-    <div class="doclist">
-      <a class="doc" href="#" data-doc="datasheet" download><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg><b>Technical datasheet</b><span>PDF · 2 pages</span></a>
-      <a class="doc" href="#" data-doc="coa" download><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg><b>Certificate of Analysis</b><span>Representative lot · PDF</span></a>
-      <a class="doc" href="#" data-doc="sds" download><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg><b>Safety data sheet</b><span>PDF · 16 sections</span></a>
-      <a class="doc" href="docs/dmf-summary.pdf" download><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg><b>DMF filing summary</b><span>PDF</span></a>
-      <a class="doc" href="docs/quality-overview.pdf" download><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg><b>Quality system overview</b><span>PDF</span></a>
-      <a class="doc" href="contact.html#quote"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg><b>DMF letter of authorisation</b><span>On request</span></a>
-    </div>
+    <h3>Documents</h3>
+    <p>The datasheet, a representative certificate of analysis and the safety data sheet for
+      this product are available without a request. A lot-specific COA is issued with your
+      order. The DMF letter of authorisation and the quality agreement are released under a
+      technical agreement.</p>
+    <div class="doclist" id="pdp-doclist"></div>
   </div>
   <div class="tabpanel" data-ppanel="related" style="display:none">
     <h3>Often used together</h3>
@@ -400,7 +394,7 @@
 </div>
 <script src="assets/js/data.js?v=1cab995c31"></script>
 <script>window.TL_CUR="€";window.TL_CUR_CODE="EUR";</script>
-<script src="assets/js/main.js?v=7bc3b213c5"></script>
+<script src="assets/js/main.js?v=65e65ec5a4"></script>
 <script>
 /* Cookie-free pageview ping. Failures never surface to the visitor. */
 (function () {

@@ -2395,18 +2395,12 @@ def page_product():
     <dl id="pdp-spectable"></dl>
   </div>
   <div class="tabpanel" data-ppanel="docs" style="display:none">
-    <h3>Documents you can download now</h3>
-    <p>Datasheet, representative COA and the safety data sheet for this product are available
-      without a request. The lot-specific COA ships with your order; the DMF letter of
-      authorisation and the quality agreement are released under a technical agreement.</p>
-    <div class="doclist">
-      <a class="doc" href="#" data-doc="datasheet" download>{d}<b>Technical datasheet</b><span>PDF · 2 pages</span></a>
-      <a class="doc" href="#" data-doc="coa" download>{d}<b>Certificate of Analysis</b><span>Representative lot · PDF</span></a>
-      <a class="doc" href="#" data-doc="sds" download>{d}<b>Safety data sheet</b><span>PDF · 16 sections</span></a>
-      <a class="doc" href="docs/dmf-summary.pdf" download>{d}<b>DMF filing summary</b><span>PDF</span></a>
-      <a class="doc" href="docs/quality-overview.pdf" download>{d}<b>Quality system overview</b><span>PDF</span></a>
-      <a class="doc" href="contact.html#quote">{d}<b>DMF letter of authorisation</b><span>On request</span></a>
-    </div>
+    <h3>Documents</h3>
+    <p>The datasheet, a representative certificate of analysis and the safety data sheet for
+      this product are available without a request. A lot-specific COA is issued with your
+      order. The DMF letter of authorisation and the quality agreement are released under a
+      technical agreement.</p>
+    <div class="doclist" id="pdp-doclist"></div>
   </div>
   <div class="tabpanel" data-ppanel="related" style="display:none">
     <h3>Often used together</h3>

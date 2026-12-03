@@ -835,28 +835,47 @@
       document.head.appendChild(el);
     })();
 
+    function dlEscDoc(t) {
+      return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+      });
+    }
+
     // Documents are rendered from the catalogue: a product only offers the
     // files that exist, so the consumables no longer show links that 404.
     var docBox = document.getElementById("pdp-docs");
     if (docBox) {
       var docs = p.docs || [];
-      var dlEsc = function (t) {
-        return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) {
-          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
-        });
-      };
+      // The sidebar only offers the COA, and only as a request: everything
+      // else lives in the Documentation tab.
       var head = '<span class="pdp__docs-k">Documents</span>';
-      if (!docs.length) {
+      var coaDocs = docs.filter(function (d) { return d.kind === "coa"; });
+      if (!coaDocs.length) {
         docBox.innerHTML = head +
-          '<span class="pdp__docs-none">Available on request</span>';
+          '<span class="pdp__docs-none">COA available on request</span>';
       } else {
-        docBox.innerHTML = head + docs.map(function (d) {
-          var coa = d.kind === "coa";
-          return '<a href="' + (coa ? "#" : dlEsc(d.url)) + '"' +
-            (coa ? ' data-doc="coa"' : ' download target="_blank" rel="noopener"') +
-            '>' + dlEsc(d.label) + " <i>PDF</i></a>";
+        docBox.innerHTML = head + coaDocs.map(function (d) {
+          return '<a href="#" data-doc="coa">' + dlEscDoc(d.label) +
+            " <i>PDF</i></a>";
         }).join("");
       }
+    }
+
+    // The Documentation tab lists the same files as the sidebar, plus the DMF
+    // letter which is only ever released on request.
+    var docList = document.getElementById("pdp-doclist");
+    if (docList) {
+      var tabDocs = p.docs || [];
+      var tabHtml = tabDocs.map(function (d) {
+        var coa = d.kind === "coa";
+        return '<a class="doc" href="' + (coa ? "#" : dlEscDoc(d.url)) + '"' +
+          (coa ? ' data-doc="coa"' : ' download') +
+          '><b>' + dlEscDoc(d.label) + '</b><span>' +
+          (coa ? "Representative lot · PDF" : "PDF") + '</span></a>';
+      }).join("");
+      tabHtml += '<a class="doc" href="contact.html#quote">' +
+        '<b>DMF letter of authorisation</b><span>On request</span></a>';
+      docList.innerHTML = tabHtml;
     }
 
     // documents for this SKU (sds is per family, the rest per product)
