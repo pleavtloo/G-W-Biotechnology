@@ -2344,9 +2344,6 @@ def page_product():
         </div>
         <div class="pdp__docs" id="pdp-docs">
           <span class="pdp__docs-k">Documents</span>
-          <a href="#" data-doc="datasheet" download>{d} Datasheet <i>PDF</i></a>
-          <a href="#" data-doc="coa" download>{d} COA <i>PDF</i></a>
-          <a href="#" data-doc="sds" download>{d} SDS <i>PDF</i></a>
         </div>
         <div class="buybox__meta">
           <span>{ck} COA with every lot</span>
@@ -3657,6 +3654,40 @@ def page_contact():
 # --------------------------------------------------------------------------
 # data.js
 # --------------------------------------------------------------------------
+def product_docs(p):
+    """Which documents exist for this product.
+
+    Not every product has all three: the consumables (PVDF membranes,
+    ultrafiltration devices) ship none of them, and some families share a single
+    SDS. Returning only what is on disk stops the page offering files that 404.
+    A record may also list extra documents explicitly:
+
+        docs:
+          - label: Protocol
+            file: protocol-maxsortin-cd3.pdf
+    """
+    got = []
+    seen = set()
+
+    def add(kind, label, filename):
+        if filename in seen:
+            return
+        if not os.path.exists(os.path.join(OUT, "docs", filename)):
+            return
+        seen.add(filename)
+        got.append({"kind": kind, "label": label, "url": "docs/" + filename})
+
+    add("datasheet", "Datasheet", "datasheet-%s.pdf" % p["slug"])
+    add("coa", "COA", "coa-%s.pdf" % p["slug"])
+    add("sds", "SDS", "sds-%s.pdf" % p["cat"])
+
+    for extra in p.get("docs") or []:
+        if isinstance(extra, dict) and extra.get("file"):
+            add("file", extra.get("label") or "Document", extra["file"])
+
+    return got
+
+
 def write_data_js():
     payload = {
         "products": [dict(slug=p["slug"], name=p["name"], cat=p["cat"], apps=p["apps"],
@@ -3664,6 +3695,7 @@ def write_data_js():
                           highlights=p["highlights"], specs=p["specs"], sizes=p["sizes"],
                           variants=p.get("variants") or [],
                           imageTile=p.get("image_tile") or "",
+                          docs=product_docs(p),
                           shopId=p.get("shop_product_id"))
                      for p in PRODUCTS],
         "cats": {c["id"]: c["name"] for c in CATEGORIES},

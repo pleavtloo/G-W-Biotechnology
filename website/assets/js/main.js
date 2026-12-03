@@ -835,6 +835,30 @@
       document.head.appendChild(el);
     })();
 
+    // Documents are rendered from the catalogue: a product only offers the
+    // files that exist, so the consumables no longer show links that 404.
+    var docBox = document.getElementById("pdp-docs");
+    if (docBox) {
+      var docs = p.docs || [];
+      var dlEsc = function (t) {
+        return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+        });
+      };
+      var head = '<span class="pdp__docs-k">Documents</span>';
+      if (!docs.length) {
+        docBox.innerHTML = head +
+          '<span class="pdp__docs-none">Available on request</span>';
+      } else {
+        docBox.innerHTML = head + docs.map(function (d) {
+          var coa = d.kind === "coa";
+          return '<a href="' + (coa ? "#" : dlEsc(d.url)) + '"' +
+            (coa ? ' data-doc="coa"' : ' download target="_blank" rel="noopener"') +
+            '>' + dlEsc(d.label) + " <i>PDF</i></a>";
+        }).join("");
+      }
+    }
+
     // documents for this SKU (sds is per family, the rest per product)
     $$("[data-doc]").forEach(function (a) {
       var kind = a.getAttribute("data-doc");

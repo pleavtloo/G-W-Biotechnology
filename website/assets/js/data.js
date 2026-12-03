@@ -40,6 +40,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/actsep-cd3-cd28-tile.webp",
+   "docs": [],
    "shopId": 568
   },
   {
@@ -82,6 +83,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/maxsortin-cd3-tile.webp",
+   "docs": [],
    "shopId": 581
   },
   {
@@ -129,6 +131,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/maxsortin-cd4-tile.webp",
+   "docs": [],
    "shopId": 586
   },
   {
@@ -176,6 +179,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd8-beads-tile.webp",
+   "docs": [],
    "shopId": 607
   },
   {
@@ -217,6 +221,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/maxsortin-cd14-tile.webp",
+   "docs": [],
    "shopId": 609
   },
   {
@@ -253,6 +258,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/maxsortin-cd14-kit-tile.webp",
+   "docs": [],
    "shopId": 576
   },
   {
@@ -289,6 +295,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/tcr-ab-beads-tile.webp",
+   "docs": [],
    "shopId": 589
   },
   {
@@ -337,6 +344,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/actcel-t-activation-tile.webp",
+   "docs": [],
    "shopId": 593
   },
   {
@@ -373,6 +381,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd3-mab-tile.webp",
+   "docs": [],
    "shopId": 561
   },
   {
@@ -409,6 +418,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd28-mab-tile.webp",
+   "docs": [],
    "shopId": 559
   },
   {
@@ -450,6 +460,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd16-mab-tile.webp",
+   "docs": [],
    "shopId": 597
   },
   {
@@ -484,6 +495,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd20-mab-tile.webp",
+   "docs": [],
    "shopId": 560
   },
   {
@@ -518,6 +530,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd52-mab-tile.webp",
+   "docs": [],
    "shopId": 558
   },
   {
@@ -554,6 +567,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cd137-mab-tile.webp",
+   "docs": [],
    "shopId": 530
   },
   {
@@ -591,6 +605,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il2-tile.webp",
+   "docs": [],
    "shopId": 528
   },
   {
@@ -633,6 +648,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il3-tile.webp",
+   "docs": [],
    "shopId": 569
   },
   {
@@ -683,6 +699,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il7-tile.webp",
+   "docs": [],
    "shopId": 533
   },
   {
@@ -733,6 +750,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il12-tile.webp",
+   "docs": [],
    "shopId": 539
   },
   {
@@ -783,6 +801,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il15-tile.webp",
+   "docs": [],
    "shopId": 572
   },
   {
@@ -826,6 +845,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il18-tile.webp",
+   "docs": [],
    "shopId": 541
   },
   {
@@ -875,6 +895,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/il21-tile.webp",
+   "docs": [],
    "shopId": 622
   },
   {
@@ -911,6 +932,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/activin-a-tile.webp",
+   "docs": [],
    "shopId": 595
   },
   {
@@ -959,6 +981,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/bfgf-tile.webp",
+   "docs": [],
    "shopId": 544
   },
   {
@@ -1001,6 +1024,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/egf-tile.webp",
+   "docs": [],
    "shopId": 619
   },
   {
@@ -1044,6 +1068,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/fibronectin-tile.webp",
+   "docs": [],
    "shopId": 546
   },
   {
@@ -1086,6 +1111,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/vitronectin-tile.webp",
+   "docs": [],
    "shopId": 549
   },
   {
@@ -1122,6 +1148,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/laminin-511-tile.webp",
+   "docs": [],
    "shopId": 635
   },
   {
@@ -1158,6 +1185,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/noggin-tile.webp",
+   "docs": [],
    "shopId": 631
   },
   {
@@ -1201,6 +1229,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/tgf-b1-tile.webp",
+   "docs": [],
    "shopId": 632
   },
   {
@@ -1244,6 +1273,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/4-1bb-ligand-tile.webp",
+   "docs": [],
    "shopId": 543
   },
   {
@@ -1292,6 +1322,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/scf-tile.webp",
+   "docs": [],
    "shopId": 554
   },
   {
@@ -1329,6 +1360,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/flt3l-tile.webp",
+   "docs": [],
    "shopId": 545
   },
   {
@@ -1371,6 +1403,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/tnfa-tile.webp",
+   "docs": [],
    "shopId": 615
   },
   {
@@ -1407,6 +1440,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/nk-kit-30-tile.webp",
+   "docs": [],
    "shopId": 600
   },
   {
@@ -1443,6 +1477,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/nk-kit-20-tile.webp",
+   "docs": [],
    "shopId": 564
   },
   {
@@ -1480,6 +1515,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/msc-kit-20-tile.webp",
+   "docs": [],
    "shopId": 565
   },
   {
@@ -1517,6 +1553,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/psc-medium-tile.webp",
+   "docs": [],
    "shopId": null
   },
   {
@@ -1551,6 +1588,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/hek293-medium-tile.webp",
+   "docs": [],
    "shopId": 603
   },
   {
@@ -1586,6 +1624,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/organoid-matrix-tile.webp",
+   "docs": [],
    "shopId": 638
   },
   {
@@ -1622,6 +1661,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cik-kit-tile.webp",
+   "docs": [],
    "shopId": 566
   },
   {
@@ -1660,6 +1700,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/cryo-solution-tile.webp",
+   "docs": [],
    "shopId": 596
   },
   {
@@ -1701,6 +1742,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ok432-tile.webp",
+   "docs": [],
    "shopId": 548
   },
   {
@@ -1764,6 +1806,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-15ml-tile.webp",
+   "docs": [],
    "shopId": 0
   },
   {
@@ -1827,6 +1870,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-4ml-tile.webp",
+   "docs": [],
    "shopId": 0
   },
   {
@@ -1890,6 +1934,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/ultrafiltration-05ml-tile.webp",
+   "docs": [],
    "shopId": 0
   },
   {
@@ -1934,6 +1979,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/pvdf-membrane-022-tile.webp",
+   "docs": [],
    "shopId": 0
   },
   {
@@ -1978,6 +2024,7 @@ window.TL = {
     }
    ],
    "imageTile": "assets/img/products/pvdf-membrane-045-tile.webp",
+   "docs": [],
    "shopId": 0
   }
  ],
