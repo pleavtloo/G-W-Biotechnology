@@ -3648,6 +3648,13 @@ def page_contact():
 # --------------------------------------------------------------------------
 # data.js
 # --------------------------------------------------------------------------
+DOC_DIRS = (os.path.join(ROOT, "content", "docs"), os.path.join(OUT, "docs"))
+
+
+def _doc_exists(name):
+    return any(os.path.exists(os.path.join(d, name)) for d in DOC_DIRS)
+
+
 def product_docs(p):
     """Which documents exist for this product.
 
@@ -3668,7 +3675,8 @@ def product_docs(p):
         bare = str(filename or "").split("/")[-1]
         if not bare or bare in seen:
             return
-        if not os.path.exists(os.path.join(OUT, "docs", bare)):
+        # documents live under content/ so a deploy never resets them away
+        if not _doc_exists(bare):
             return
         seen.add(bare)
         got.append({"kind": kind, "label": label, "url": "docs/" + bare})

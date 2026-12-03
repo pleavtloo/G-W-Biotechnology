@@ -179,6 +179,24 @@ REDIRECTS = """# trailing slash for the root only; everything else is a real fil
 
 
 # ---------------------------------------------------------------- main
+def publish_docs():
+    """Copy the document library into dist/docs.
+
+    The PDFs live under content/ so that the deploy script (which resets
+    website/ on every tick) cannot delete an upload.
+    """
+    src = os.path.join(ROOT, "content", "docs")
+    dst = os.path.join(DIST, "docs")
+    if not os.path.isdir(src):
+        return 0
+    os.makedirs(dst, exist_ok=True)
+    n = 0
+    for f in os.listdir(src):
+        if f.lower().endswith(".pdf"):
+            shutil.copy2(os.path.join(src, f), os.path.join(dst, f))
+            n += 1
+    return n
+
 def main():
     no_min = "--no-min" in sys.argv
 
