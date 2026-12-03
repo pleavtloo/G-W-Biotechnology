@@ -7532,3 +7532,98 @@ body {
   color: var(--muted);
   font-weight: 500;
 }
+
+/* COA request dialog — the file is emailed by QA, never downloaded directly */
+.coa-pop {
+  position: fixed;
+  inset: 0;
+  z-index: 210;
+  background: rgba(8, 23, 41, 0.42);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s, visibility 0.25s;
+}
+
+.coa-pop.is-open { opacity: 1; visibility: visible; }
+
+.coa-pop__box {
+  width: min(460px, 94vw);
+  background: #fff;
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-2);
+  padding: 26px 28px 22px;
+  position: relative;
+  transform: translateY(-8px);
+  transition: transform 0.25s var(--ease);
+}
+
+.coa-pop.is-open .coa-pop__box { transform: none; }
+
+.coa-pop__x {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: 0;
+  background: none;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.coa-pop h3 { margin: 0 0 8px; font-size: 1.06rem; }
+
+.coa-pop__lede {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.coa-pop__f {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.coa-pop__f em { font-style: normal; font-weight: 400; color: var(--muted-2); }
+
+.coa-pop__f input {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.coa-pop__f input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(42, 66, 153, 0.12);
+}
+
+.coa-pop__ok {
+  margin: 4px 0 0;
+  padding: 12px 14px;
+  background: var(--mist-2);
+  border-left: 3px solid var(--brand);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.coa-pop__note {
+  margin: 12px 0 0;
+  font-size: 0.76rem;
+  color: var(--muted-2);
+  line-height: 1.5;
+}

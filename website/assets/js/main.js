@@ -838,6 +838,17 @@
     // documents for this SKU (sds is per family, the rest per product)
     $$("[data-doc]").forEach(function (a) {
       var kind = a.getAttribute("data-doc");
+      if (kind === "coa") {
+        // QA emails the certificate by hand, so the link opens a request form
+        a.setAttribute("href", "#");
+        a.removeAttribute("download");
+        a.removeAttribute("target");
+        a.addEventListener("click", function (ev) {
+          ev.preventDefault();
+          if (window.TLCoaRequest) window.TLCoaRequest(p);
+        });
+        return;
+      }
       var key = kind === "sds" ? p.cat : p.slug;
       a.setAttribute("href", "docs/" + kind + "-" + key + ".pdf");
       a.setAttribute("download", "");
@@ -1353,5 +1364,70 @@
       greeting.innerHTML = "You are looking at <b>" + esc(p.name) + "</b>. Ask for its specifications, " +
         "sizes or documents; for method design I will hand you to an application scientist.";
     }
+  }
+})();
+
+/* ---------------- COA request ----------------
+ * Certificates are sent by QA rather than downloaded. The German site has no
+ * API of its own, so nginx forwards /api/coa-request to the US instance.
+ */
+(function () {
+  var pop = document.getElementById("coa-pop");
+  if (!pop) return;
+  var form = document.getElementById("coa-form");
+  var okBox = document.getElementById("coa-ok");
+  var btn = form ? form.querySelector('button[type="submit"]') : null;
+  var current = null;
+
+  function open(product) {
+    current = product || {};
+    if (okBox) okBox.hidden = true;
+    if (form) { form.hidden = false; form.reset(); }
+    if (btn) { btn.disabled = false; btn.textContent = "Send me the COA"; }
+    pop.classList.add("is-open");
+    pop.setAttribute("aria-hidden", "false");
+    var email = form && form.querySelector('input[name="email"]');
+    if (email) setTimeout(function () { email.focus(); }, 80);
+  }
+
+  function close() {
+    pop.classList.remove("is-open");
+    pop.setAttribute("aria-hidden", "true");
+  }
+
+  window.TLCoaRequest = open;
+
+  pop.addEventListener("click", function (e) { if (e.target === pop) close(); });
+  var x = pop.querySelector(".coa-pop__x");
+  if (x) x.addEventListener("click", close);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = (form.querySelector('input[name="email"]') || {}).value || "";
+      var lot = (form.querySelector('input[name="lot"]') || {}).value || "";
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim())) {
+        if (btn) btn.textContent = "Enter a valid email";
+        return;
+      }
+      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+      fetch(((window.TL && window.TL.api) || "/api") + "/coa-request", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          email: email.trim(),
+          lot: lot.trim(),
+          slug: (current && current.slug) || "",
+          product: (current && current.name) || "",
+        }),
+      }).then(function (r) { return r.json(); }).then(function (d) {
+        if (!d || !d.ok) throw new Error((d && d.error) || "failed");
+        form.hidden = true;
+        if (okBox) okBox.hidden = false;
+      }).catch(function () {
+        if (btn) { btn.disabled = false; btn.textContent = "Try again"; }
+      });
+    });
   }
 })();

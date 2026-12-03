@@ -2357,6 +2357,29 @@ def page_product():
     </div>
   </div>
 
+        <div class="coa-pop" id="coa-pop" aria-hidden="true">
+          <div class="coa-pop__box" role="dialog" aria-modal="true" aria-labelledby="coa-title">
+            <button type="button" class="coa-pop__x" aria-label="Close">&times;</button>
+            <h3 id="coa-title">Request the Certificate of Analysis</h3>
+            <p class="coa-pop__lede">Enter your work email and our quality team will send the
+              certificate for this product within one business day.</p>
+            <form id="coa-form">
+              <label class="coa-pop__f">Work email
+                <input type="email" name="email" required placeholder="you@company.com"
+                  autocomplete="email">
+              </label>
+              <label class="coa-pop__f">Lot number <em>(optional)</em>
+                <input name="lot" placeholder="Printed on the vial label">
+              </label>
+              <button class="btn" type="submit" style="width:100%">Send me the COA</button>
+            </form>
+            <p class="coa-pop__ok" id="coa-ok" hidden>Request received. The certificate will arrive
+              within one business day.</p>
+            <p class="coa-pop__note">Your address is only used to send this document and is not
+              shared.</p>
+          </div>
+        </div>
+
   <div class="tabs" role="tablist">
     <button class="tab is-active" data-ptab="overview">Overview</button>
     <button class="tab" data-ptab="specs">Specifications</button>
