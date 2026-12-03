@@ -3664,12 +3664,14 @@ def product_docs(p):
     seen = set()
 
     def add(kind, label, filename):
-        if filename in seen:
+        # the admin stores "docs/xxx.pdf"; the check needs the bare name
+        bare = str(filename or "").split("/")[-1]
+        if not bare or bare in seen:
             return
-        if not os.path.exists(os.path.join(OUT, "docs", filename)):
+        if not os.path.exists(os.path.join(OUT, "docs", bare)):
             return
-        seen.add(filename)
-        got.append({"kind": kind, "label": label, "url": "docs/" + filename})
+        seen.add(bare)
+        got.append({"kind": kind, "label": label, "url": "docs/" + bare})
 
     # An explicit list wins outright: once an editor has curated the documents
     # in the admin, guessing from file names would add unwanted entries back.
