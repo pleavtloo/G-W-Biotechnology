@@ -67,3 +67,8 @@ specs:
 image_tile: assets/img/products/ultrafiltration-15ml-tile.webp
 image: assets/img/products/ultrafiltration-15ml.webp
 shop_product_id: 0
+docs:
+- label: instruction for use
+  file: docs/tlb-ifu-ufc-015-en.pdf
+- label: flyer
+  file: docs/tlb-fly-ufc-all-en.pdf
