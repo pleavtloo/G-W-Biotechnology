@@ -397,7 +397,7 @@ async function handleRegister(rawBody, req, res) {
   }
 
   await sendMailDirect({
-    to: process.env.LEAD_TO || "info@gwbiotec.com",
+    to: process.env.LEAD_TO || "info@gwbioth.com",
     subject: "[account] New registration — " + company,
     text: "New customer account waiting for approval.\n\n" +
       "Name:    " + name + "\nCompany: " + company + "\nEmail:   " + email + "\n\n" +
@@ -767,7 +767,7 @@ async function createOrder(rawBody, req, res) {
         : "Payment: we will email a secure card payment link within one business day (Mon–Fri).\n" +
           "Card details are entered on Stripe's page, not on our site.");
 
-  const mailTo = process.env.LEAD_TO || "info@gwbiotec.com";
+  const mailTo = process.env.LEAD_TO || "info@gwbioth.com";
 
   // SMTP takes ~10s per message; the customer must not wait for it. The order is
   // already persisted above, so mail failures are logged and nothing is lost.
@@ -1159,7 +1159,7 @@ const server = http.createServer(async (req, res) => {
           }).catch(() => {});
         }
         sendMailDirect({
-          to: process.env.LEAD_TO || "info@gwbiotec.com",
+          to: process.env.LEAD_TO || "info@gwbioth.com",
           subject: "[paid] " + oid + " \u2014 " + amount,
           text: "Order " + oid + " was paid by card.\n\n" +
             "Customer: " + (f.organisation || f.work_email || "") + "\n" +

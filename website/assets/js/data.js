@@ -3136,7 +3136,7 @@ window.TL = {
   "dc": "Dendritic & Macrophage"
  },
  "contact": {
-  "email": "info@gwbiotec.com",
+  "email": "info@gwbioth.com",
   "phone": "+1 442 944 9891",
   "address": "Pfarrer-Bergmann-Straße 59, 55127 Mainz, Deutschland"
  },

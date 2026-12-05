@@ -965,7 +965,7 @@
   /* ---------------- forms ---------------- */
   /* ---------------- forms: real submit ---------------- */
   var API = (window.TL && window.TL.api) || "/api";
-  var MAIL = (window.TL && window.TL.contact && window.TL.contact.email) || "info@gwbiotec.com";
+  var MAIL = (window.TL && window.TL.contact && window.TL.contact.email) || "info@gwbioth.com";
   // Public Turnstile site key, injected at build time. Empty = widget off (local builds).
   var TS_KEY = (window.TL && window.TL.turnstileSiteKey) || "";
 
@@ -1248,7 +1248,7 @@
   var greeting = document.getElementById("ai-greeting");
 
   var DATA = window.TL || { products: [], cats: {} };
-  var MAIL = (window.TL && window.TL.contact && window.TL.contact.email) || "info@gwbiotec.com";
+  var MAIL = (window.TL && window.TL.contact && window.TL.contact.email) || "info@gwbioth.com";
   var AV = '<img src="assets/img/avatar/avatar-b1.jpg" alt="">';
 
   function esc(s) {

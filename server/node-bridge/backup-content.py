@@ -28,7 +28,7 @@ DEST = os.environ.get("BACKUP_DIR", "/opt/backups")
 STATUS_FILE = os.environ.get("BACKUP_STATUS", "/opt/tl-api/backup-status.json")
 KEEP = int(os.environ.get("BACKUP_KEEP", "14"))
 ENV_FILE = os.environ.get("MAIL_ENV", "/etc/tl-mail.env")
-TO = os.environ.get("BACKUP_TO", "info@gwbiotec.com")
+TO = os.environ.get("BACKUP_TO", "info@gwbioth.com")
 
 
 def load_env(path):
